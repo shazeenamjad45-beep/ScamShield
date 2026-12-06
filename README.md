@@ -44,4 +44,4 @@ We built and launched **ScamShield**, a privacy-first, in-browser machine learni
 
 A complete, fast, and accessible scam-protection web application that empowers parents, elders, and families to verify suspicious texts, screenshots, voice messages, and links in seconds — running **100% privately inside the browser** with real trained machine learning models and zero external API dependencies.
 
-🌐 **Visit our live web application:** *(Paste your Vercel link here)*
+🌐 **Visit our live web application:** https://scam-shield-tawny-ten.vercel.app
